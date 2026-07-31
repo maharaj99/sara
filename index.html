@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aduri's Birthday Special Menu | A Recipe of Love & Biryani</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sacramento&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Page Flip Sound Effect -->
+    <audio id="pageFlipSound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-200.mp3" preload="auto"></audio>
+
+    <!-- Floating Background Food & Heart Elements -->
+    <div class="decorations-container" id="decorationsContainer"></div>
+
+    <!-- MAIN CONTAINER -->
+    <main class="menu-wrapper">
+        
+        <!-- COVER SECTION -->
+        <section class="menu-section cover-section active" id="coverSection">
+            <div class="menu-border-outer">
+                <div class="menu-border-inner">
+                    <div class="cover-content">
+                        <div class="vintage-ribbon">CHIEF FOOD INSPECTOR</div>
+
+                        <h1 class="restaurant-name">La Aduri&#8209;licious Cuisine</h1>
+                        <div class="divider-ornate">
+                            <span class="star-gold">&#9733;</span>
+                            <span class="line-gold"></span>
+                            <span class="star-gold">&#9733;</span>
+                        </div>
+                        <h2 class="menu-subtitle">BIRTHDAY SPECIAL MENU</h2>
+                        <h3 class="menu-main-title">Aduri's Foodie Chronicle</h3>
+                        <p class="tagline">Curated exclusively for my baby, baccha, moyna, sona & janpakhi — the ultimate food lover!</p>
+                        
+                        <!-- Open Button -->
+                        <button class="btn btn-gold" id="openMenuBtn">
+                            Open Aduri's Menu <i class="fas fa-book-open"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKLET CONTAINER (Hidden initially, shown after opening) -->
+        <div class="booklet-container hidden" id="bookletContainer">
+            
+            <!-- PAGE WRAPPER -->
+            <div class="book-pages" id="bookPagesContainer">
+                
+                <!-- ================= PAGE 1: APPETIZERS (THE MENU RITUALS) ================= -->
+                <div class="book-page active" data-page="1">
+                    <div class="page-layout-split">
+                        <!-- Left Side: Menu Content -->
+                        <div class="page-content-side paper-texture">
+                            <h3 class="section-title">Appetizers</h3>
+                            <p class="section-description">How Aduri baby behaves at restaurants — the sacred menu inspection rituals!</p>
+                            
+                            <div class="menu-items-list">
+                                <div class="menu-item">
+                                    <div class="item-header">
+                                        <h4 class="item-name">The 30-Minute Menu Inspection</h4>
+                                        <span class="item-price">100% Focus</span>
+                                    </div>
+                                    <p class="item-desc">Reads every single page, line, and ingredient with intense concentration — even though my baccha already knows she's ordering Biryani!</p>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="item-header">
+                                        <h4 class="item-name">Ingredient Forensics & High-IQ Analysis</h4>
+                                        <span class="item-price">Master Chef</span>
+                                    </div>
+                                    <p class="item-desc">Our smart little moyna inspecting the ingredients, checking if there's cashew paste, butter, or hidden spices like a food detective.</p>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="item-header">
+                                        <h4 class="item-name">The "What Should We Order?" Dilemma</h4>
+                                        <span class="item-price">Pure Cuteness</span>
+                                    </div>
+                                    <p class="item-desc">Asks 5 times what we should get, rejects all suggestions, and sweetly orders whatever her foodie heart desired from the start!</p>
+                                </div>
+                            </div>
+
+                            <div class="page-footer-note">
+                                *Sourced with pure affection for my sona.
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Visual & Story -->
+                        <div class="page-visual-side">
+                            <div class="ornate-frame">
+                                <div class="frame-inner">
+                                    <img src="images/photo1.jpg" alt="Aduri studying the menu card" class="joy-photo" id="joyMenuPhoto">
+                                </div>
+                            </div>
+                            <div class="story-note">
+                                <p class="script-font">"Watching my Aduri baby read the menu with 100% laser focus is my absolute favorite view!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= PAGE 2: MAIN COURSE (WHY SHE IS LIKE BIRYANI) ================= -->
+                <div class="book-page" data-page="2">
+                    <div class="page-layout-split">
+                        <!-- Left Side: Comparisons -->
+                        <div class="page-content-side paper-texture">
+                            <h3 class="section-title">Main Courses</h3>
+                            <p class="section-description">Why Aduri baby is just like my absolute favorite dishes — rich, flavorful & essential!</p>
+
+                            <div class="menu-items-list">
+                                <div class="menu-item" data-food="biryani">
+                                    <div class="item-header">
+                                        <h4 class="item-name"><i class="fas fa-bowl-rice gold-icon"></i> Biryani Supreme</h4>
+                                        <span class="item-price">Aduri's Favorite</span>
+                                    </div>
+                                    <p class="item-desc">Aromatic, rich, layered with goodness, and essential to life! Just like Biryani, Aduri baby brings comfort and flavor. (Even when my janpakhi acts a little spicy like a green chili!).</p>
+                                </div>
+
+                                <div class="menu-item" data-food="shawarma">
+                                    <div class="item-header">
+                                        <h4 class="item-name"><i class="fas fa-drumstick-bite gold-icon"></i> Cozy Shawarma Wrap</h4>
+                                        <span class="item-price">Warmest Hugs</span>
+                                    </div>
+                                    <p class="item-desc">Warm, comforting, loaded with goodness, wrapped in pure affection. Hugging my little baccha feels exactly like a warm shawarma on a chilly evening.</p>
+                                </div>
+
+                                <div class="menu-item" data-food="tandoori">
+                                    <div class="item-header">
+                                        <h4 class="item-name"><i class="fas fa-fire gold-icon"></i> Sizzling Feast & Tandoori</h4>
+                                        <span class="item-price">Hot & Delicious</span>
+                                    </div>
+                                    <p class="item-desc">Bold, red, sizzling, loaded with pizza & roasted chicken! My moyna brings fiery energy, excitement, and unbeatable flavor to every single day.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Illustrations/Visuals -->
+                        <div class="page-visual-side">
+                            <div class="food-compare-cards">
+                                <!-- Biryani Card -->
+                                <div class="food-card active" id="card-biryani">
+                                    <img src="images/photo2.jpg" class="food-card-photo" alt="Aduri focused on menu">
+                                    <div class="food-card-content">
+                                        <div class="food-card-header">
+                                            <span class="food-emoji">🍛</span>
+                                            <h5>Why Aduri is like Biryani</h5>
+                                        </div>
+                                        <p class="food-comparison-text">"Rich, aromatic, comforting, and I can never get tired of having my sona in my life. You are the ultimate comfort food for my soul!"</p>
+                                    </div>
+                                </div>
+                                <!-- Shawarma Card -->
+                                <div class="food-card" id="card-shawarma">
+                                    <img src="images/photo3.jpg" class="food-card-photo" alt="Aduri choosing food">
+                                    <div class="food-card-content">
+                                        <div class="food-card-header">
+                                            <span class="food-emoji">🌯</span>
+                                            <h5>Why Aduri is like Shawarma</h5>
+                                        </div>
+                                        <p class="food-comparison-text">"Warm, tightly wrapped with love, full of goodness, and bringing pure happiness to my heart every day."</p>
+                                    </div>
+                                </div>
+                                <!-- Tandoori Feast Card -->
+                                <div class="food-card" id="card-tandoori">
+                                    <img src="images/photo6.jpg" class="food-card-photo" alt="Aduri with roasted chicken feast">
+                                    <div class="food-card-content">
+                                        <div class="food-card-header">
+                                            <span class="food-emoji">🍗</span>
+                                            <h5>Why Aduri is like a Sizzling Feast</h5>
+                                        </div>
+                                        <p class="food-comparison-text">"Overwhelming happiness, spicy roasted chicken, pizza, and endless laughter. Every meal with you is a grand celebration!"</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="interactive-prompt">
+                                <i class="fas fa-hand-pointer"></i> Hover over the items to see why she is like them!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= PAGE 3: CHEF'S SPECIAL (RESTAURANT SIMULATOR) ================= -->
+                <div class="book-page" data-page="3">
+                    <div class="page-layout-split">
+                        <!-- Left Side: Interactive Ordering Game -->
+                        <div class="page-content-side paper-texture">
+                            <h3 class="section-title">Chef's Specials</h3>
+                            <p class="section-description">How Aduri reacts at restaurants! Select an event to see her real photo reactions:</p>
+
+                            <div class="reactor-menu">
+                                <div class="order-option active" data-reaction="biryani" data-dish="Double Chicken Biryani Arrives" data-photo="images/photo1.jpg">
+                                    <div class="order-checkbox"><i class="fas fa-check"></i></div>
+                                    <div class="order-details">
+                                        <span class="order-title">Double Chicken Biryani Arrives</span>
+                                        <span class="order-effect">Effect: Deep focus, eyes sparkling, pure bliss!</span>
+                                    </div>
+                                </div>
+
+                                <div class="order-option" data-reaction="elaichi" data-dish="Elaichi (Cardamom) Found in Biryani!" data-photo="images/photo5.jpg">
+                                    <div class="order-checkbox"><i class="fas fa-times"></i></div>
+                                    <div class="order-details">
+                                        <span class="order-title">Elaichi (Cardamom) in Biryani</span>
+                                        <span class="order-effect">Effect: Shocked open mouth, total betrayal face!</span>
+                                    </div>
+                                </div>
+
+                                <div class="order-option" data-reaction="waiting" data-dish="Waiter says '30 Mins for Biryani'" data-photo="images/photo4.jpg">
+                                    <div class="order-checkbox"><i class="fas fa-clock"></i></div>
+                                    <div class="order-details">
+                                        <span class="order-title">30-Minute Wait Time</span>
+                                        <span class="order-effect">Effect: Staring blankly towards the kitchen door...</span>
+                                    </div>
+                                </div>
+
+                                <div class="order-option" data-reaction="feast" data-dish="Huge Table Feast (Pizza & Roasted Chicken)" data-photo="images/photo6.jpg">
+                                    <div class="order-checkbox"><i class="fas fa-pizza-slice"></i></div>
+                                    <div class="order-details">
+                                        <span class="order-title">Huge Table Feast Arrives</span>
+                                        <span class="order-effect">Effect: Facepalm! "So much food, where do I start?!"</span>
+                                    </div>
+                                </div>
+
+                                <div class="order-option" data-reaction="dessert_scan" data-dish="Scanning Menu Book for Desserts" data-photo="images/photo7.jpg">
+                                    <div class="order-checkbox"><i class="fas fa-ice-cream"></i></div>
+                                    <div class="order-details">
+                                        <span class="order-title">Inspecting Menu Book for Dessert</span>
+                                        <span class="order-effect">Effect: Deep concentration reading menu book</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: The Reaction Display Frame -->
+                        <div class="page-visual-side">
+                            <div class="reactor-display">
+                                <div class="ornate-frame gold-frame">
+                                    <div class="frame-inner">
+                                        <!-- Active Display Image -->
+                                        <img src="images/photo1.jpg" alt="Aduri restaurant reaction" class="joy-photo active-photo" id="joyReactionPhoto">
+                                    </div>
+                                </div>
+                                <div class="dish-bubble" id="dishBubble">
+                                    <span class="bubble-text">"YAY! Double Chicken Biryani is here! No talking while baccha eats!"</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= PAGE 4: DESSERT & WISH (THE FINALE) ================= -->
+                <div class="book-page" data-page="4">
+                    <div class="page-layout-split">
+                        <!-- Left Side: Desserts & Candle Blow -->
+                        <div class="page-content-side paper-texture">
+                            <h3 class="section-title">Desserts</h3>
+                            <p class="section-description">The sweet finale for my baby. Blow out candles to unlock her secret letter!</p>
+
+                            <div class="menu-items-list">
+                                <div class="menu-item">
+                                    <div class="item-header">
+                                        <h4 class="item-name"><i class="fas fa-stroopwafel gold-icon"></i> White Chocolate Waffles</h4>
+                                        <span class="item-price">Aduri's Favorite 🧇</span>
+                                    </div>
+                                    <p class="item-desc">Warm, crispy, golden waffles drizzled with rich, creamy white chocolate. Just as sweet, comforting, and delightful as my sona's radiant smile!</p>
+                                </div>
+
+                                <div class="menu-item">
+                                    <div class="item-header">
+                                        <h4 class="item-name"><i class="fas fa-ice-cream gold-icon"></i> Sweet Wishes Ice Cream</h4>
+                                        <span class="item-price">Incredible</span>
+                                    </div>
+                                    <p class="item-desc">Sweet, cool, and keeping life delicious. A lifetime supply of happy days for my janpakhi!</p>
+                                </div>
+                            </div>
+
+                            <!-- Candle Section -->
+                            <div class="cake-container">
+                                <div class="cake-box">
+                                    <div class="cake-plate"></div>
+                                    <div class="cake-body">
+                                        <div class="cake-frosting"></div>
+                                        <div class="cake-cream"></div>
+                                    </div>
+                                    <div class="candles">
+                                        <div class="candle active" id="candle-1">
+                                            <div class="flame"></div>
+                                        </div>
+                                        <div class="candle active" id="candle-2">
+                                            <div class="flame"></div>
+                                        </div>
+                                        <div class="candle active" id="candle-3">
+                                            <div class="flame"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="cake-instruction">Click all 3 candles to blow them out & unlock your letter!</p>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: The Love Letter Card & Birthday Portrait -->
+                        <div class="page-visual-side">
+                            <!-- Prominent Birthday Portrait Frame -->
+                            <div class="ornate-frame gold-frame birthday-portrait">
+                                <div class="frame-inner">
+                                    <img src="images/photo8.jpg" alt="Aduri radiant smile" class="joy-photo">
+                                </div>
+                            </div>
+                            <div class="story-note">
+                                <p class="script-font" style="font-size: 1.8rem; color: var(--gold-light); margin-top: 10px;">"Happy Birthday to my sweetest Aduri sona!"</p>
+                            </div>
+
+                            <!-- Envelope / Seal Box -->
+                            <div class="envelope-container" id="envelopeContainer" style="margin-top: 15px;">
+                                <div class="envelope" id="envelope">
+                                    <div class="envelope-flap"></div>
+                                    <div class="wax-seal" id="waxSeal">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="envelope-paper">
+                                        <p class="envelope-preview">Click seal to open...</p>
+                                    </div>
+                                </div>
+                                <p class="envelope-note">Blow out the cake candles first to unlock Aduri's secret letter!</p>
+                            </div>
+
+                            <!-- Real Love Letter Modal / Sliding Panel -->
+                            <div class="love-letter-paper hidden" id="loveLetter">
+                                <div class="letter-inner">
+                                    <button class="close-letter-btn" id="closeLetterBtn"><i class="fas fa-times"></i></button>
+                                    <div class="royal-crown"><i class="fas fa-crown"></i></div>
+                                    <h4 class="letter-heading">Happy Birthday, My Aduri Baby! 🎉</h4>
+                                    <div class="joy-frame-small">
+                                        <img src="images/photo8.jpg" alt="Aduri radiant smiling portrait" class="joy-photo-small" id="joyDessertPhoto">
+                                    </div>
+                                    <div class="letter-body script-font">
+                                        <p>To my dearest Aduri — my sweet baccha, my baby, my moyna, my sona, and my janpakhi! 💖</p>
+                                        <p>Watching my little foodie scan restaurant menus with that intense 100% laser focus, seeing your beautiful smile light up when Biryani & White Chocolate Waffles arrive, and even the funny faces my baby makes when discovering elaichi in your plate — I cherish every single moment of it.</p>
+                                        <p>You bring flavor, warmth, laughter, and endless sweetness to my life just like the most perfect recipe in the world. On your special birthday, I wish you endless happiness, eternal smiles, and a lifetime supply of your favorite Biryani, White Chocolate Waffles, and sweet treats!</p>
+                                        <p>I love you more than words (and food) could ever describe! Happy Birthday, my Aduri! 🎂✨</p>
+                                        <p class="signature">Forever Yours,</p>
+                                        <p class="signature-name">Your Biggest Fan ❤️</p>
+                                    </div>
+                                    <div class="letter-hearts">
+                                        <i class="fas fa-heart"></i>
+                                        <i class="fas fa-heart"></i>
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- End page wrapper -->
+
+        </div> <!-- End booklet container -->
+
+    </main>
+
+    <!-- CONFETTI CANVAS -->
+    <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
